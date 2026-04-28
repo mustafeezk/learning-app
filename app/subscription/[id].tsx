@@ -1,7 +1,7 @@
 import { Link, useLocalSearchParams } from 'expo-router';
 import React from 'react';
 import { Text, View } from 'react-native';
-const subscriptionDetails = () => {
+const SubscriptionDetails = () => {
     const {id} =useLocalSearchParams<{id:string}>();
   return (
     <View>
@@ -11,4 +11,4 @@ const subscriptionDetails = () => {
   )
 }
 
-export default subscriptionDetails
+export default SubscriptionDetails

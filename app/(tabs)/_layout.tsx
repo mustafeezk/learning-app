@@ -8,7 +8,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context"
 const TabIcon = ({ focused, icon }: TabIconProps) => {
     return (
         <View className="items-center justify-center">
-            <View className={clsx("rounded-full p-5", focused && "bg-primary")}>
+            <View className={clsx("rounded-full p-5", focused && "bg-orange-500")}>
                 <Image source={icon} 
                  style={{ width: 18, height: 18, resizeMode: "contain" }}
                 />
